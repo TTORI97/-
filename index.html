@@ -1,0 +1,156 @@
+<!doctype html><html lang=ko><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>투운사 2027</title><link rel=manifest href="manifest.webmanifest"><link rel=apple-touch-icon href="icon.png"><style>
+*{box-sizing:border-box}body{margin:0;background:#0b1013;color:#edf2f4;font:16px/1.65 system-ui,sans-serif;word-break:keep-all;--m:#60ecc2;--l:#283338}button,input,select{font:inherit;color:inherit;border:1px solid var(--l);background:#182126;padding:10px 15px;border-radius:12px;cursor:pointer}button:hover,button.on{color:var(--m);border-color:#4f9987;background:#15352e}button.main{background:var(--m);color:#09251e;font-weight:750}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,main{max-width:1120px;margin:auto;padding:22px 32px}header{justify-content:space-between;border-bottom:1px solid var(--l)}strong{font-size:20px}i,b,a{color:var(--m);font-style:normal}nav button{border:0;background:none;color:#abb7bf;font-weight:650}h1{font-size:29px;margin:8px 0 22px}h2{font-size:26px;line-height:1.4;margin:14px 0}small,.sub{color:#a4b3bc;font-size:14px}section,aside,dialog{border:1px solid var(--l);border-radius:22px;background:#121a1f;padding:24px}section{padding:34px;background:radial-gradient(ellipse at 100% 0,#183531,transparent 48%),#131c21}article{display:grid;grid-template-columns:1.75fr 1fr;gap:20px;align-items:start}aside{max-height:610px;overflow:auto}aside button,.wide,select,input{width:100%;text-align:left;margin:5px 0}aside button{display:flex;justify-content:space-between;align-items:center;border:0;background:transparent;padding:11px;gap:8px}aside button span{flex:1}aside button small{display:block}progress{accent-color:var(--m);width:100%;height:8px}p{color:#c4d0d7}blockquote{margin:24px 0;padding:18px;border-radius:14px;background:#0c1419;color:#d7e3e8}summary{cursor:pointer;color:#ffcf7d}details{margin:18px 0}dialog{color:inherit;width:min(460px,95%);max-height:90vh}dialog::backdrop{background:#000b}.grow{flex:1}.bad{color:#ff957e}button:disabled{opacity:.65}label{display:block;margin-top:12px}.bar{margin-bottom:16px}.big{font-size:1.21em;font-weight:550}#list{margin-top:12px}footer{margin:20px 0;color:#90a4ae;font-size:13px}
+@media(max-width:760px){article{display:block}main,header{padding:14px 16px}main{padding-bottom:95px}section,aside{padding:19px;margin-bottom:15px}nav{position:fixed;bottom:0;left:0;width:100%;background:#10181cfb;z-index:2;padding:10px 10px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--l)}nav button{flex:1;padding:10px 0}button{padding:10px}h1{font-size:23px;margin:3px 0 13px}h2{font-size:23px}.row{gap:7px}strong{font-size:18px}}
+</style><header><strong><i>▰</i> 투운사 <i>2027</i></strong><nav></nav><button onclick="settings()">학습 설정</button></header><main></main><dialog></dialog><script>
+const raw=`
+1금융상품
+양도성예금증서 CD|은행의 정기예금에 양도성을 부여한 증서|만기 전 자금이 필요하면 시장에서 팔 수 있다. 매매가격은 달라질 수 있다.|은행이 발행하는 양도 가능한 예금증서는?
+기업어음 CP|기업이 단기 자금을 조달하기 위해 발행하는 약속어음|발행기업의 신용을 살핀다. 은행 예금과 구분하자.|기업이 단기 조달을 위해 발행하는 약속어음은?
+환매조건부매매 RP|증권을 팔면서 약정한 시점과 가격에 되사기로 하는 거래|채권을 넘겨 현금을 조달하고 이후 다시 사온다.|증권을 매도하며 재매입 조건을 붙이는 거래는?
+ETF|거래소에 상장돼 장중 매매할 수 있는 펀드|시장가격은 순자산가치와 다를 수 있다. 지정가 주문 시 괴리율도 살핀다.|거래소에서 주식처럼 매매하는 펀드는?
+ETN|발행사가 기초지수에 연동한 수익을 지급하는 상장지수증권|기초지수가 올라도 발행사의 채무불이행 위험이 남는다.|발행사 신용위험을 부담하는 상장지수증권은?
+ELS|주가나 주가지수 등에 따라 지급액이 달라지는 파생결합증권|조기상환 조건과 만기 손실 조건을 따로 읽는다. 원금 손실이 가능하다.|주가 연계 파생결합증권의 약자는?
+순자산가치 NAV|펀드 자산에서 부채를 차감한 금액|자산 105억, 부채 5억이면 순자산은 100억이다. 좌당 가치는 좌수로 나눈다.|펀드 자산총액에서 부채총액을 빼면?
+일반사무관리회사|위탁받은 기준가격 계산 등 펀드 사무를 수행하는 회사|펀드 평가자료를 반영해 기준가를 산출하는 업무와 종목을 고르는 운용업무를 구별하자.|펀드 기준가 계산 등 사무를 위탁받는 회사는?
+신탁업자|펀드 재산을 보관·관리하는 역할을 맡는 기관|투자 결정을 내리는 운용사와 재산을 보관하는 기관을 구분한다.|펀드 재산 보관·관리를 담당하는 기관은?
+1세제와 절세
+과세표준|세율을 적용하는 기준 금액|소득공제는 보통 이 기준을 줄이고 세액공제는 계산된 세금을 줄인다.|세율을 곱하는 기준 금액은?
+원천징수|소득 지급자가 지급 단계에서 세금을 떼어 납부하는 방식|이자를 받을 때 세금이 먼저 빠져도 그것으로 납세가 항상 끝나지는 않는다.|소득 지급 단계에서 지급자가 세금을 미리 떼는 방식은?
+분리과세|특정 소득을 종합소득과 합산하지 않고 별도로 과세하는 방식|원천징수는 징수 방법이고 분리과세는 합산 여부와 관련된다.|특정 소득을 종합소득에 합산하지 않는 과세 방식은?
+종합과세|합산 대상인 여러 소득을 모아 세액을 계산하는 방식|근로소득과 합산 대상 금융소득이 있으면 함께 고려한다.|여러 대상 소득을 모아 세액을 계산하는 방식은?
+한계세율|과세표준이 한 단위 늘 때 그 증가분에 적용되는 세율|누진세 구조에서 상위 구간에 들어가도 전체 금액에 최고세율을 적용하지 않는다.|추가로 발생한 과세표준에 적용되는 세율은?
+세액공제|계산한 세액에서 일정액을 직접 빼는 제도|공제 가능 세액이 충분할 때 산출세액 80만원에서 10만원 공제하면 70만원이다.|과세표준 대신 산출세액을 직접 줄이는 공제는?
+ISA|여러 금융상품을 한 계좌에서 관리하는 개인종합자산관리계좌|계좌 내 손익통산이 가능한 상품 범위와 비과세 요건을 함께 살핀다.|개인종합자산관리계좌의 영문 약자는?
+IRP|퇴직급여와 개인 부담금 등을 관리하는 개인형퇴직연금|납입 시점과 연금 수령 시점의 과세를 구분한다.|개인형퇴직연금의 영문 약자는?
+1부동산
+직접환원법|안정적인 순영업소득을 환원율로 나눠 가치를 추정하는 방법|연 순영업소득 5천만원 ÷ 5% = 10억원. 소득이 같으면 환원율 상승 시 가치는 하락한다.|한 기간의 순영업소득을 환원율로 나누는 평가법은?
+순영업소득 NOI|유효총소득에서 부동산 운영경비를 차감한 금액|공실을 반영한 임대수입 등에서 관리비 등을 뺀다. 차입금 원리금은 차감 전이다.|부동산 유효총소득에서 운영경비를 뺀 금액은?
+리츠 REITs|다수 투자자의 자금을 모아 부동산 등에 투자하는 회사|건물을 직접 사는 대신 회사 주식을 보유해 임대수익 등에 참여한다.|부동산투자회사를 뜻하는 용어는?
+LTV|담보가치 대비 대출금의 비율|담보 5억, 대출 3억이면 60%다. 소득을 분모로 쓰지 않는다.|담보가치를 분모로 쓰는 대출 비율은?
+DSCR|채무상환에 쓸 수 있는 현금흐름을 해당 기간 원리금 상환액으로 나눈 값|가용 현금 120, 원리금 100이면 1.2배다.|원리금 상환액 대비 가용 현금흐름을 나타내는 배수는?
+2대안투자와 해외투자
+사모주식 PE|비상장기업 지분 인수 등으로 기업가치 상승을 추구하는 투자|매각이나 상장으로 회수하기까지 시간이 길어질 수 있다.|비상장기업 지분에 투자해 가치 상승을 추구하는 투자 유형은?
+벤처캐피털 VC|성장 잠재력이 높은 초기 기업 등에 모험자본을 제공하는 투자|안정적인 이자보다 사업 성공에 따른 지분가치 상승을 기대한다.|초기 혁신기업에 모험자본을 공급하는 투자자는?
+프로젝트금융 PF|프로젝트 자체의 미래 현금흐름을 주된 상환 재원으로 삼는 금융|유료도로의 미래 통행료가 대출 상환 재원이 되는 사례를 떠올리자.|개별 사업의 현금흐름 중심으로 자금을 조달하는 방식은?
+환헤지|환율 변동이 자산가치에 미치는 영향을 줄이는 거래|달러를 받을 예정이라면 달러 선물을 매도해 하락 위험을 줄일 수 있다.|외화가치 변동 위험을 줄이는 거래는?
+원화환산수익률|현지 수익과 환율 변동을 곱셈으로 결합한 원화 기준 수익률|환노출 상태에서 현지 자산 +10%, 원화 표시 외화가격 −5%라면 1.1 × 0.95 − 1 = 4.5%다.|해외투자 성과를 국내 통화로 측정한 수익률은?
+국제분산투자|여러 국가에 투자해 특정 국가에 집중된 위험을 줄이는 전략|시장 간 상관관계가 높아지면 분산 효과가 작아질 수 있다.|국가 간 수익률 차이를 활용해 집중 위험을 줄이는 전략은?
+2기본적 분석
+PER|주가를 주당순이익으로 나눈 배수|주가 5만원, EPS 5천원이면 10배. 적자기업은 해석에 주의한다.|주당순이익을 분모로 하는 주가배수는?
+PBR|주가를 주당순자산으로 나눈 배수|주가 8천원, BPS 1만원이면 0.8배다. 낮은 수익성도 원인일 수 있다.|주당순자산 대비 주가 배수는?
+ROE|당기순이익을 평균 자기자본으로 나눈 수익성 지표|순이익 10억, 평균 자기자본 100억이면 10%. 부채 확대도 지표를 높일 수 있다.|평균 자기자본 대비 순이익 비율은?
+유동비율|유동자산을 유동부채로 나눈 비율|유동자산 120, 유동부채 80이면 150%. 재고도 포함한다.|단기 지급능력을 유동자산 전체로 평가하는 비율은?
+EPS|보통주 한 주에 귀속되는 순이익|기본 EPS 계산에는 가중평균 유통보통주식수를 쓴다.|주당순이익의 약자는?
+고든 성장모형|다음 기 배당금을 요구수익률과 일정한 영구성장률의 차이로 나누는 모형|배당 500원, 요구수익률 8%, 성장률 3%면 1만원. 요구수익률이 성장률보다 커야 한다.|배당이 일정률로 영구 성장한다고 가정하는 주식평가 모형은?
+2기술적 분석·산업분석
+이동평균선|최근 일정 기간 가격의 평균을 이어 만든 선|5일 단순이동평균은 최근 5거래일 가격의 합을 5로 나눈다.|최근 가격을 평균 내 추세를 부드럽게 보여주는 선은?
+골든크로스|단기 이동평균선이 장기 이동평균선을 아래에서 위로 돌파하는 현상|추세 전환의 신호로 해석하지만 상승을 보장하지 않는다.|단기선이 장기선을 상향 돌파하는 현상은?
+데드크로스|단기 이동평균선이 장기 이동평균선을 위에서 아래로 돌파하는 현상|이동평균은 과거 가격을 반영해 신호가 늦을 수 있다.|단기선이 장기선을 하향 돌파하는 현상은?
+RSI|일정 기간 상승과 하락의 상대적 강도를 0~100으로 나타낸 지표|평균 상승폭과 평균 하락폭의 절댓값이 같고 0보다 크면 50이다.|가격 상승폭과 하락폭을 비교하는 상대강도지수는?
+산업수명주기|산업을 도입·성장·성숙·쇠퇴 등 발전 단계로 구분하는 관점|성숙기에는 수요 증가가 둔화돼 점유율 경쟁이 심해질 수 있다.|산업을 도입기부터 쇠퇴기까지 나누는 분석틀은?
+포터의 5요인|기존 경쟁, 신규 진입, 대체재, 구매자와 공급자의 교섭력으로 산업을 분석|공급업체가 소수라면 원료 가격 협상에서 우위를 가질 수 있다.|두 집단의 교섭력과 세 가지 경쟁 압력을 살피는 모형은?
+2리스크관리
+VaR|주어진 기간과 신뢰수준에 해당하는 손실분포의 분위수|연속분포에서 하루 95% VaR가 1억이면 1억을 넘게 잃을 확률은 약 5%. 최대손실은 아니다.|손실분포의 특정 분위수로 위험을 표시하는 지표는?
+ES|분포의 최악 구간에서 발생하는 손실의 평균|95% 기준이면 손실이 가장 큰 5% 구간의 평균을 본다.|극단적인 꼬리 구간 손실을 평균한 지표는?
+스트레스 테스트|극단적 시장 상황을 가정해 포트폴리오 손실을 점검하는 방법|금리 급등과 환율 급변이 동시에 일어나는 시나리오를 적용한다.|위기 시나리오로 자산의 충격을 평가하는 방법은?
+신용위험|상대방의 채무불이행이나 신용도 악화로 손실이 발생할 위험|회사채 발행사의 신용등급 하락이 대표적이다.|채무자의 상환능력 악화에서 오는 위험은?
+시장유동성위험|원하는 시점에 큰 가격 양보 없이 거래하기 어려울 위험|거래량이 적은 채권을 급히 팔면 큰 폭의 할인이 필요할 수 있다.|시장 매수세 부족으로 헐값 매각이 우려되는 위험은?
+운영위험|인력·절차·시스템의 실패나 외부 사건으로 발생하는 손실 위험|주문 수량 오입력, 시스템 장애 등이 해당한다.|내부 프로세스 실패나 전산 장애로 인한 위험은?
+3직무윤리·법규
+선관주의의무|업무에 요구되는 합리적인 주의를 기울일 의무|투자 전 필요한 정보를 조사하고 위험을 검토하는 과정에 초점을 둔다.|선량한 관리자로서 필요한 주의를 기울일 의무는?
+충실의무|고객의 이익을 위해 성실하게 업무를 수행할 의무|운용사 자신의 수수료 수익 때문에 고객에게 불리한 거래를 해서는 안 된다.|자신의 이익보다 고객 이익을 우선하는 의무는?
+미공개중요정보 이용|법에서 정한 자가 공개 전 중요정보를 특정 증권 등 거래에 이용하는 행위|공시 전 알게 된 중대한 합병정보로 내부자가 매매하는 상황을 떠올리자.|내부자가 공개 전 중요한 회사 정보를 매매에 활용한 행위는?
+시세조종|인위적인 거래 등으로 시세나 거래가 활발한 듯한 외관을 만드는 행위|거래가 성황인 듯 오인시키려 서로 짜고 주문을 맞추는 사례가 있다.|매매를 유인할 목적으로 가격을 인위적으로 움직이는 행위는?
+적합성 원칙|투자권유 시 고객의 재산상황과 투자경험 등에 비추어 부적합한 상품을 권유하지 않는 원칙|권유가 있었는지 먼저 살핀다. 적용 대상 고객과 상품 요건도 확인한다.|투자권유 단계에서 고객에게 맞지 않는 상품 권유를 제한하는 원칙은?
+적정성 원칙|권유 없이 일정 상품을 계약하려는 일반금융소비자에게 부적정 여부를 판단하고 해당 시 알리는 원칙|소비자가 먼저 거래를 요청해도 적용 대상이면 부적정 사실을 알리고 확인받는다.|비권유 거래에서 일정 상품의 부적정 여부를 판단하는 원칙은?
+설명의무|상품의 중요사항을 소비자가 이해할 수 있도록 설명할 의무|원금손실 가능성과 비용은 의사결정에 중요한 정보다.|상품의 주요 내용과 위험을 이해할 수 있게 전달할 의무는?
+투자매매업|자기 계산으로 금융투자상품을 매매하는 영업 등|증권사가 거래의 당사자가 되는 경우를 생각하자.|자기 계산으로 금융투자상품을 매매하는 영업은?
+투자중개업|타인의 계산으로 금융투자상품 매매를 중개하는 영업 등|고객의 매수 주문을 시장에 연결하는 경우다.|고객 계산으로 매매를 중개하는 영업은?
+투자일임업|투자판단의 전부 또는 일부를 맡아 개별 고객별로 운용하는 영업|조언만 제공하는 투자자문과 달리 위임 범위 안에서 운용한다.|개별 고객의 투자판단을 위임받아 운용하는 영업은?
+자율규제|업계 단체 등이 자체 규정에 따라 회원 등의 영업질서를 관리하는 방식|금융투자협회의 회원 규율과 정부 감독기관의 공적 규제를 구분한다.|업계가 자체 기준을 마련해 구성원을 규율하는 방식은?
+3주식·채권 운용
+패시브 운용|기준지수의 성과를 추종하는 전략|지수 구성 종목을 같은 비중으로 복제하는 방법이 있다.|지수 수익률 추종을 목표로 하는 전략은?
+액티브 운용|종목선택이나 자산배분 등으로 벤치마크 초과수익을 추구하는 전략|리서치를 통해 지수보다 특정 종목을 더 많이 담기도 한다.|적극적인 종목선택으로 기준지수를 이기려는 전략은?
+준강형 효율적 시장|모든 공개정보가 가격에 반영된다고 보는 시장|공개된 재무제표만으로 일관된 위험조정 초과수익을 얻기 어렵다고 본다.|모든 공개정보까지 가격에 반영된다는 효율성 단계는?
+맥컬리 듀레이션|현금흐름의 현재가치 비중으로 가중한 평균 지급 시점|만기에만 현금이 나오는 무이표채에서는 만기와 같다.|채권 현금흐름의 현재가치 가중평균 시점은?
+수정 듀레이션|작은 수익률 변화에 대한 채권가격의 상대적 민감도|수정 듀레이션 4, 수익률 0.5%p 상승이면 가격은 약 2% 하락한다. 변화율 ≈ −4 × 0.005.|수익률 변화에 따른 가격변화율을 1차 근사하는 듀레이션은?
+컨벡시티|채권가격과 수익률 관계의 곡률을 측정하는 지표|가격변화율 근사에 ½ × 컨벡시티 × 수익률변화²을 더해 곡률을 반영한다.|듀레이션의 선형 근사를 보완하는 곡률 지표는?
+만기수익률 YTM|약정 현금흐름의 현재가치 합을 채권가격과 같게 하는 할인율|일반 고정금리채의 현금흐름이 같으면 가격이 오를 때 이 할인율은 떨어진다.|채권의 약정 현금흐름으로 계산한 내부수익률은?
+3파생상품
+콜옵션|미리 정한 가격에 기초자산을 살 권리|만기 가격 110, 행사가 100, 프리미엄 3이면 매수자 순손익은 비용·금리 무시 시 7이다.|기초자산 매수 권리를 주는 옵션은?
+풋옵션|미리 정한 가격에 기초자산을 팔 권리|만기 가격 90, 행사가 100이면 매수자 행사이익은 10이다. 순손익은 프리미엄도 뺀다.|기초자산 매도 권리를 주는 옵션은?
+선물|거래소에서 표준화한 조건으로 거래하고 일일정산하는 미래 매매계약|매수자와 매도자 양쪽에 이행 의무가 있다.|거래소 표준화와 일일정산이 특징인 계약은?
+선도|당사자가 장외에서 미래 거래 조건을 정하는 계약|기업이 수출대금 입금일에 맞춰 환율을 정하는 사례다.|장외에서 만기와 수량을 맞춤 설정하는 미래 매매계약은?
+보호적 풋|기초자산을 보유하면서 풋옵션을 사는 전략|주가 하락 때 팔 권리로 방어한다. 보험료처럼 프리미엄을 부담한다.|주식 보유와 풋 매수를 결합한 전략은?
+커버드 콜|기초자산을 보유하면서 콜옵션을 파는 전략|프리미엄을 받지만 행사가 위로 상승할 때 추가 이익이 제한된다.|주식 보유와 콜 매도를 결합한 전략은?
+3성과평가·분산투자
+샤프지수|무위험수익률 대비 초과수익률을 총위험인 표준편차로 나눈 값|수익률 8%, 무위험 2%, 표준편차 12%면 0.5다.|총위험 한 단위당 초과수익률은?
+트레이너지수|무위험수익률 대비 초과수익률을 베타로 나눈 값|수익률 8%, 무위험 2%, 베타 1.2이면 5%다.|베타 한 단위당 초과수익률을 나타내는 지표는?
+젠센 알파|실제 수익률에서 CAPM 기준 요구수익률을 뺀 값|실제 9%, 모형 기준 7%이면 +2%p다.|실제 수익률과 CAPM 기준 수익률의 차이는?
+정보비율 IR|벤치마크 대비 평균 초과수익률을 추적오차로 나눈 값|연 초과수익 2%, 연 추적오차 4%이면 0.5다.|벤치마크 대비 성과를 추적오차로 나눈 지표는?
+베타|시장수익률에 대한 자산수익률의 민감도|시장과의 공분산을 시장수익률 분산으로 나눈다. 시장 자체는 1이다.|시장수익률에 대한 회귀 기울기는?
+CAPM|무위험수익률에 베타와 시장위험프리미엄의 곱을 더해 기대수익률을 구하는 모형|무위험 2%, 시장 기대수익률 7%, 베타 1.2이면 2% + 1.2 × 5% = 8%다.|베타로 균형 기대수익률을 구하는 자본자산가격결정모형은?
+체계적 위험|시장 전체에 영향을 주어 분산투자로 제거하기 어려운 위험|광범위한 금리 충격 등은 여러 종목을 담아도 남는다.|잘 분산한 뒤에도 남는 시장 공통 위험은?
+비체계적 위험|개별 기업 등에 고유해 분산투자로 줄일 수 있는 위험|특정 기업의 공장 사고로 인한 영향을 여러 종목으로 나눈다.|종목 분산으로 줄일 수 있는 기업 고유 위험은?
+상관계수|두 변수의 선형 동행 정도를 −1부터 1까지 나타낸 값|다른 조건이 같고 두 자산을 양의 비중으로 담으면 상관이 낮을수록 포트폴리오 분산이 작아진다.|두 수익률의 공분산을 각 표준편차의 곱으로 나누면?
+3거시경제
+실질 GDP|가격 변동 효과를 제거한 국내 최종 생산 규모|가격만 오르고 생산량은 그대로라면 실질 생산은 늘지 않는다.|물가 변동을 제거한 국내총생산은?
+GDP 디플레이터|명목 GDP를 실질 GDP로 나누고 100을 곱한 물가지표|명목 110, 실질 100이면 110이다. 소비자 구매 품목만 보는 지표와 범위가 다르다.|명목 GDP와 실질 GDP의 비율로 계산한 물가지표는?
+실질금리|화폐 구매력 변화를 반영한 금리|사후 실질금리는 (1+명목금리) ÷ (1+물가상승률) − 1이다. 낮은 금리에서는 두 비율의 차이로 근사한다.|명목금리에서 물가 효과를 제거한 금리는?
+스태그플레이션|경기 부진과 물가 상승이 함께 나타나는 상황|원유 공급 충격은 생산비를 높이고 생산을 위축시킬 수 있다.|경기 침체와 인플레이션이 겹치는 현상은?
+1계산 연습
+10억원|순영업소득 4천만원을 4%로 직접환원한 가치|4천만 ÷ 0.04 = 10억. 퍼센트를 소수로 바꾼다.|연 순영업소득 4천만원, 환원율 4%인 건물의 직접환원 가치는?
+8억원|순영업소득 4천만원을 5%로 직접환원한 가치|4천만 ÷ 0.05 = 8억. 환원율이 오르면 평가액은 내려간다.|연 순영업소득 4천만원, 환원율 5%인 건물의 직접환원 가치는?
+6억원|담보가치 10억원에 대출비율 60%를 적용한 금액|10억 × 0.6 = 6억. 실제 대출한도 규정과는 별개의 가정이다.|담보가치 10억원, 실제 LTV 60%일 때 대출액은?
+12억원|자산 15억원에서 부채 3억원을 차감한 순자산|15억 − 3억 = 12억. 펀드 전체 기준이다.|펀드의 자산이 15억, 부채가 3억원이면 순자산은?
+2계산 연습
+4.5%|현지 자산 10% 상승과 외화 5% 하락의 결합|1.10 × 0.95 − 1 = 0.045|현지 수익률 +10%, 원화로 본 외화가치 −5%일 때 환노출 원화수익률은?
+5%|순이익 5억을 평균 자기자본 100억으로 나눈 값|5 ÷ 100 = 0.05|당기순이익 5억, 평균 자기자본 100억원이면 ROE는?
+−1%|자산과 환율이 각각 +10%, −10% 변할 때의 복합 변화율|1.1 × 0.9 − 1 = −0.01|환헤지 없이 현지 주가가 10% 오르고 원화 표시 외화가격이 10% 내리면 원화수익률은? 배당과 비용은 무시한다.
+2%|시장가치 대비 이익 비율의 계산|주당순이익을 주가로 나눈다. 1 ÷ 50 = 0.02|PER이 50배라면 그 역수인 이익수익률은?
+3계산 연습
+−2%|수정 듀레이션 4와 수익률 50bp 상승|50bp = 0.005이므로 −4 × 0.005 = −0.02|수정 듀레이션 4인 채권의 수익률이 50bp 상승했다. 1차 근사 가격변화율은?
++3%|수정 듀레이션 6과 수익률 50bp 하락|−6 × (−0.005) = 0.03|수정 듀레이션 6인 채권의 수익률이 50bp 하락했다. 1차 근사 가격변화율은?
++8%|시장위험프리미엄에 베타를 곱하고 무위험수익률을 더한 결과|2% + 1.2 × (7% − 2%) = 8%|무위험수익률 2%, 시장 기대수익률 7%, 베타 1.2인 주식의 CAPM 기대수익률은?
++6%|수익률에서 무위험수익률을 차감한 값|9% − 3% = 6%p. 샤프지수의 분자다.|자산수익률 9%, 무위험수익률 3%일 때 무위험 대비 초과수익률은?
+`
+const $=s=>document.querySelector(s),M=$('main'),D=$('dialog'),A=[],groups=[]
+let g
+for(let line of raw.trim().split('\n')){let [n,d,e,q]=line.split('|');if(!d){groups.push(g=n);continue}A.push({n,d,e,q,g,id:A.length})}
+let S=JSON.parse(localStorage.getItem('tw27')||'null')||{r:{},fav:[],err:[],days:{},goal:[5,10,10],memo:{},size:16}
+const date=(k=0)=>{let d=new Date();d.setDate(d.getDate()+k);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')},today=date(),T=S.days[today]??=[[],[],[]]
+let tab=0,id=S.last||0,filter='',term='',mode='',reveal=false,answer=null,choices=[],type='4',pool=[],pos=0,score=0
+const save=()=>{try{localStorage.setItem('tw27',JSON.stringify(S))}catch{alert('저장 공간을 확인해 주세요.')}},mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]),esc=t=>t.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),due=x=>S.r[tab+'-'+x.id]?.next<=today
+function items(){return A.filter(x=>x.g.startsWith(filter)&&[x.n,x.g,x.d,x.e].join(' ').toLowerCase().includes(term.toLowerCase())&&(!mode||(mode=='저장'?S.fav.includes(x.id):mode=='오답'?S.err.includes(x.id):due(x))))}
+function pick(i){id=i;S.last=i;save();answer=null;reveal=false;let x=A[i];choices=mix([i,...mix(A.filter(y=>y.id!=i&&y.g==x.g)).map(y=>y.id).concat(mix(A.filter(y=>y.g!=x.g)).map(y=>y.id)).slice(0,3)]);if(type=='OX')choices=[Math.random()<.5?i:choices.find(v=>v!=i)];draw();scrollTo(0,0)}
+function start(t){tab=t;filter=term=mode='';pool=[];pos=score=0;pick(t==2?(S.err[0]??T[0][0]??id):id)}
+function daily(){let a=items().filter(x=>!T[tab].includes(x.id)),order=tab==2?[...S.err,...T[0],...T[1],...mix(a).map(x=>x.id)]:[...a.filter(due),...a.filter(x=>!S.r[tab+'-'+x.id]),...a].map(x=>x.id);pool=[...new Set(order)].filter(i=>a.some(x=>x.id==i)).slice(0,Math.max(1,S.goal[tab]-T[tab].length));if(!pool.length)pool=items().map(x=>x.id).slice(0,S.goal[tab]);pos=score=0;if(pool.length)pick(pool[0]);else alert('선택한 범위에 학습할 항목이 없어.')}
+function logResult(ok){if(!T[tab].includes(id))T[tab].push(id);let key=tab+'-'+id,l=ok?Math.min(4,(S.r[key]?.l||0)+1):0;S.r[key]={l,next:date([1,3,7,14,30][l])};if(tab==2){S.err=S.err.filter(i=>i!=id);if(!ok)S.err.push(id);score+=+ok}save()}
+function next(ok){if(tab!=2)logResult(ok);if(pool.length){if(++pos<pool.length)return pick(pool[pos]);let msg=pool.length+'개 학습 완료'+(tab==2?' · '+score+'개 정답':'');pool=[];draw();popup('<h2>'+msg+'</h2>오늘의 기록에 반영했어.');return}let a=items().map(x=>x.id);pick(a[(a.indexOf(id)+1)%a.length]??id)}
+function list(){let a=items();$('#list').innerHTML=a.length?a.map(x=>'<button class="'+(id==x.id?'on':'')+'" onclick="pool=[];pick('+x.id+')"><span><small>'+x.g.slice(1)+'</small>'+(tab==2?'문제 '+(x.id+1):x.n)+'</span>'+(S.err.includes(x.id)?'<i class=bad>!</i>':S.r[tab+'-'+x.id]?'✓':'›')+'</button>').join(''):'조건에 맞는 항목이 없어.'}
+function popup(s){D.innerHTML=s+'<button class="wide main" onclick="D.close()">닫기</button>';D.showModal()}
+function toggle(){S.fav=S.fav.includes(id)?S.fav.filter(i=>i!=id):[...S.fav,id];save();draw()}
+function grade(v){if(answer!==null)return;answer=v;logResult(v==id);draw()}
+function draw(){if(today!=date())return location.reload();
+let x=A[id],names=['개념정리','단어정리','퀴즈'],n=T[tab].length,goal=S.goal[tab],streak=0,off=S.days[today].flat().length?0:1
+while(S.days[date(-off-streak)]?.flat().length)streak++
+$('nav').innerHTML=names.map((s,i)=>`<button class="${tab==i?'on':''}" onclick="start(${i})">${s}</button>`).join('')
+let back=`<h2>${x.n}</h2><div class=big>${x.d}</div><blockquote><b>이렇게 이해해요</b><br>${x.e}</blockquote>`
+let correct=answer===id,asked=answer!==null
+document.body.style.fontSize=S.size+'px'
+M.innerHTML=`<div class=row><h1 class=grow>${names[tab]}</h1><small>${S.exam?'D'+((Date.parse(today)-Date.parse(S.exam))/86400000<=0?'-':'+')+Math.abs((Date.parse(S.exam)-Date.parse(today))/86400000)+' · ':''}${streak}일 연속 학습</small></div>
+<div class="row bar"><div class=grow><b>오늘 ${n} / ${goal}</b>　<small>전체 ${A.filter(y=>S.r[tab+'-'+y.id]).length} / ${A.length}</small><br><progress value=${n} max=${goal}></progress></div><button class=main onclick="daily()">${n>=goal?'추가 학습':'오늘의 학습'} →</button></div>
+<article><div><section><div class=row><b class=grow>${x.g[0]}과목 · ${x.g.slice(1)}</b><small>${pool.length?(pos+1)+' / '+pool.length:''}</small><button onclick="toggle()">${S.fav.includes(id)?'★ 저장됨':'☆ 저장'}</button></div>
+${tab==2?`<div class=row style="margin-top:16px">${['4','OX'].map(t=>`<button class="${type==t?'on':''}" onclick="type='${t}';pool=[];pick(id)">${t=='4'?'4지선다':t}</button>`).join('')}</div><h2>${x.q}</h2>${type=='OX'?'<p>제시된 답이 맞을까요?　'+A[choices[0]].n+'</p>':''}
+${(type=='OX'?[choices[0],choices[0]==id?-1:id]:choices).map((v,j)=>`<button ${asked?'disabled':''} class="wide ${asked&&id==v?'on':answer==v?'bad':''}" onclick="grade(${v})">${type=='OX'?['O','X'][j]:j+1+'　'+A[v].n}</button>`).join('')}
+${asked?`<blockquote><b class="${correct?'':'bad'}">${correct?'정답이에요':'다시 확인해요'} · ${x.n}</b><p>${x.d}</p>${x.e}</blockquote><button onclick="start(0)">개념 보기</button> <button class=main onclick="next()">다음 →</button>`:''}`:
+tab==1&&!reveal?`<div style="text-align:center;padding:60px 0"><small>뜻을 떠올려 보세요</small><h2>${x.n}</h2><button class=main onclick="reveal=true;draw()">뜻 확인하기</button></div>`:back+`<details><summary>기억해 두기 · 한 줄 메모</summary><input placeholder="나만의 암기법" value="${esc(S.memo[id]||'').replaceAll('"','&quot;')}" oninput="S.memo[id]=this.value;save()"></details><div class=row><button onclick="next(false)">내일 복습</button><button class="grow main" onclick="next(true)">${tab?'외웠어요':'이해했어요'} →</button><button onclick="tab=2;pool=[];filter=mode=term='';pick(id)">퀴즈</button></div>`}
+</section><footer>2027 시험 대비 · 기초 학습판　<button onclick="info()">수록 범위와 검증 상태</button></footer></div>
+<aside><div class=row><strong class=grow>학습 목록</strong><small>오답 ${S.err.length}개</small></div><input type=search placeholder="개념, 용어, 설명 검색" value="${esc(term).replaceAll('"','&quot;')}" oninput="term=this.value;list()"><select onchange="filter=this.value;list()">${['','1','2','3',...groups].map(v=>`<option value="${v}" ${v==filter?'selected':''}>${v?v[0]+'과목 '+v.slice(1):'전체 과목'}</option>`).join('')}</select><div class=row>${['','저장','복습','오답'].map(v=>`<button class="${mode==v?'on':''}" onclick="mode='${v}';draw()">${v||'전체'}</button>`).join('')}</div><div id=list></div></aside></article>`;list()}
+function settings(){popup(`<h2>학습 설정</h2><label>시험일<input type=date value="${S.exam||''}" onchange="S.exam=this.value;save();draw()"></label>${['개념','단어','퀴즈'].map((t,i)=>`<label>하루 ${t} 목표<input type=number min=1 max=${A.length} value=${S.goal[i]} onchange="this.value=S.goal[${i}]=Math.min(A.length,Math.max(1,Math.round(+this.value)));save();draw()"></label>`).join('')}<label>글자 크기<input type=range min=14 max=22 value=${S.size} oninput="S.size=+this.value;save();draw()"></label><p>기록은 현재 기기와 브라우저에만 저장돼요. 사이트 데이터를 지우면 사라져요.</p><button onclick="backup()">기록 내보내기</button><label>백업 불러오기<input type=file accept=".json" onchange="restore(this.files[0])"></label>`)}
+function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)]));a.download='study-'+today+'.json';a.click()}
+async function restore(f){if(!f)return;try{let z=JSON.parse(await f.text());if(!z.r||!z.memo||!z.days||!Array.isArray(z.fav)||!Array.isArray(z.err)||!Array.isArray(z.goal)||z.goal.length!=3||!z.goal.every(Number.isInteger)||!Number.isInteger(z.size)||z.exam&&!/^\d{4}-\d\d-\d\d$/.test(z.exam)||!A[z.last])throw Error();if(confirm('이 기기의 학습 기록을 백업으로 교체할까요?')){localStorage.setItem('tw27',JSON.stringify(z));location.reload()}}catch{alert('백업 파일을 확인해 주세요.')}}
+function info(){popup(`<h2>수록 범위</h2>개념 ${A.length}개 · 연결 단어 ${A.length}개 · 자체 제작 문항 ${A.length}개<p>같은 질문을 4지선다 또는 OX로 연습해요. 실제 기출문제가 아니에요.</p><p>2027년 개정 대조 미완료. 세율·한도·법정 기한 및 세부 규정은 확인 전까지 제외했어요. 블로그 전체와 표준교재 전 범위를 반영한 판은 아니에요.</p><a href="https://license.kofia.or.kr/" target=_blank>금융투자협회 자격시험센터 ↗</a><br><a href="https://www.law.go.kr/" target=_blank>국가법령정보센터 ↗</a><p>오늘의 학습은 현재 목록에서 복습할 항목과 새 항목을 골라요. 맞히면 3·7·14·30일 뒤, 틀리면 다음 날 복습해요.</p>`)}
+pick(id)
+if(location.protocol.startsWith('http')&&'serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{})
+</script></html>
